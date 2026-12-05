@@ -6,7 +6,7 @@
 ![PHPStan](https://img.shields.io/badge/dynamic/yaml?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbleedingdeacons%2Fwhats-on%2Fmain%2Fphpstan.neon.dist&query=%24.parameters.level&label=PHPStan&prefix=level%20&color=brightgreen)
 ![PHPCS](https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbleedingdeacons%2Fwhats-on%2Fmain%2F.phpcs.xml.dist&query=%2Fruleset%2Frule%5B1%5D%2F%40ref&label=PHPCS&color=brightgreen)
 ![Version](https://img.shields.io/badge/version-1.3.2-blue)
-![PHP](https://img.shields.io/badge/php-8.4%2B-777bb4)
+![PHP](https://img.shields.io/badge/php-8.6%2B-777bb4)
 ![Licence](https://img.shields.io/badge/licence-GPL--2.0--or--later-green)
 
 A Divi 5 module that shows upcoming events from **The Events Calendar** as a carousel,
@@ -17,7 +17,7 @@ from the last back to the first, and pauses while a visitor hovers over or focus
 the tab is hidden. Previous / next buttons move it one event at a time, as do swipe,
 trackpad and the arrow keys when it has focus.
 
-Requires **Divi 5** (developed against 5.19.0) and **The Events Calendar** (6.x). PHP 8.4+.
+Requires **Divi 5** (developed against 5.19.0) and **The Events Calendar** (6.x). PHP 8.6+.
 
 ## Module settings
 
@@ -132,7 +132,7 @@ The first time, install the PHP dependencies with `pwsh bin/dev.ps1 composer ins
 
 ## Quality gates
 
-CI runs all of these on every PR, on PHP 8.4 and 8.5. Run them locally through
+CI runs all of these on every PR, on PHP 8.6. Run them locally through
 `bin/dev.ps1`, so Composer and every tool it starts use Local's PHP:
 
 | Command | Gate |

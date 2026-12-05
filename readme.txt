@@ -1,7 +1,7 @@
 === What's On ===
 Requires at least: 6.5
 Tested up to: 6.8
-Requires PHP: 8.4
+Requires PHP: 8.6
 Stable tag: 1.3.2
 Build date: 2026/12/05 22:00:29
 License: GPLv2 or later
