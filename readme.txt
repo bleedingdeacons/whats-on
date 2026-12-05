@@ -2,8 +2,8 @@
 Requires at least: 6.5
 Tested up to: 6.8
 Requires PHP: 8.4
-Stable tag: 1.3.1
-Build date: 2026/11/19 16:54:38
+Stable tag: 1.3.2
+Build date: 2026/12/05 22:00:29
 License: GPLv2 or later
 
 A Divi 5 module that shows upcoming events from The Events Calendar as a carousel.
