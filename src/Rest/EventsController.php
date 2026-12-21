@@ -21,7 +21,7 @@ use WP_REST_Server;
 
 final class EventsController
 {
-    public const NAMESPACE = 'whats-on/v1';
+    public const REST_NAMESPACE = 'whats-on/v1';
 
     public function __construct(private readonly EventRepository $events = new EventRepository())
     {
@@ -30,7 +30,7 @@ final class EventsController
     public function register(): void
     {
         register_rest_route(
-            self::NAMESPACE,
+            self::REST_NAMESPACE,
             '/events',
             [
                 'methods'             => WP_REST_Server::READABLE,
