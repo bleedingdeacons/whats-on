@@ -70,7 +70,7 @@ final class Assets
                     'enqueue_top_window' => false,
                     'enqueue_app_window' => true,
                     'data_app_window'    => [
-                        'restUrl'          => esc_url_raw(rest_url(Rest\EventsController::NAMESPACE . '/events')),
+                        'restUrl'          => esc_url_raw(rest_url(Rest\EventsController::REST_NAMESPACE . '/events')),
                         'nonce'            => wp_create_nonce('wp_rest'),
                         'calendarActive'   => Events\EventRepository::isCalendarActive(),
                     ],
